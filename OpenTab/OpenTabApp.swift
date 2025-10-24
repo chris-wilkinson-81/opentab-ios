@@ -6,12 +6,28 @@
 //
 
 import SwiftUI
+import Amplify
+import AWSCognitoAuthPlugin
+
 
 @main
 struct OpenTabApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
+    
+    init() {
+        do {
+            Amplify.Logging.logLevel = .debug
+            try Amplify.add(plugin: AWSCognitoAuthPlugin())
+            try Amplify.configure(with: .amplifyOutputs)
+            print("Amplify configured")
+        } catch {
+            print("Unable to configure Amplify \(error)")
         }
     }
+    
+    var body: some Scene {
+        WindowGroup {
+            GuestView()
+        }
+    }
+    
 }

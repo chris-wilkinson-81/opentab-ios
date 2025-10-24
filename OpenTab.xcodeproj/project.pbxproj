@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A94B46932E6E49B3002D7624 /* Authenticator in Frameworks */ = {isa = PBXBuildFile; productRef = A94B46922E6E49B3002D7624 /* Authenticator */; };
+		A9745A872E6E0E3C0057FBA0 /* AWSCognitoAuthPlugin in Frameworks */ = {isa = PBXBuildFile; productRef = A9745A862E6E0E3C0057FBA0 /* AWSCognitoAuthPlugin */; };
+		A9745A892E6E0E3C0057FBA0 /* Amplify in Frameworks */ = {isa = PBXBuildFile; productRef = A9745A882E6E0E3C0057FBA0 /* Amplify */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A9356B982E4E23B100AF5216 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +35,22 @@
 		A9356BA12E4E23B100AF5216 /* OpenTabUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OpenTabUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A9745A852E6E07F90057FBA0 /* Exceptions for "OpenTab" folder in "OpenTab" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A9356B862E4E23AF00AF5216 /* OpenTab */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A9356B892E4E23AF00AF5216 /* OpenTab */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A9745A852E6E07F90057FBA0 /* Exceptions for "OpenTab" folder in "OpenTab" target */,
+			);
 			path = OpenTab;
 			sourceTree = "<group>";
 		};
@@ -52,6 +71,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A9745A872E6E0E3C0057FBA0 /* AWSCognitoAuthPlugin in Frameworks */,
+				A9745A892E6E0E3C0057FBA0 /* Amplify in Frameworks */,
+				A94B46932E6E49B3002D7624 /* Authenticator in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +134,9 @@
 			);
 			name = OpenTab;
 			packageProductDependencies = (
+				A9745A862E6E0E3C0057FBA0 /* AWSCognitoAuthPlugin */,
+				A9745A882E6E0E3C0057FBA0 /* Amplify */,
+				A94B46922E6E49B3002D7624 /* Authenticator */,
 			);
 			productName = OpenTab;
 			productReference = A9356B872E4E23AF00AF5216 /* OpenTab.app */;
@@ -195,6 +220,10 @@
 			);
 			mainGroup = A9356B7E2E4E23AF00AF5216;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A9745A832E6A3C030057FBA0 /* XCRemoteSwiftPackageReference "amplify-swift" */,
+				A94B46912E6E49B2002D7624 /* XCRemoteSwiftPackageReference "amplify-ui-swift-authenticator" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A9356B882E4E23AF00AF5216 /* Products */;
 			projectDirPath = "";
@@ -398,6 +427,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"OpenTab/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OpenTab/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -426,6 +456,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"OpenTab/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OpenTab/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -552,6 +583,43 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A94B46912E6E49B2002D7624 /* XCRemoteSwiftPackageReference "amplify-ui-swift-authenticator" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aws-amplify/amplify-ui-swift-authenticator";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.3;
+			};
+		};
+		A9745A832E6A3C030057FBA0 /* XCRemoteSwiftPackageReference "amplify-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aws-amplify/amplify-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.50.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A94B46922E6E49B3002D7624 /* Authenticator */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A94B46912E6E49B2002D7624 /* XCRemoteSwiftPackageReference "amplify-ui-swift-authenticator" */;
+			productName = Authenticator;
+		};
+		A9745A862E6E0E3C0057FBA0 /* AWSCognitoAuthPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A9745A832E6A3C030057FBA0 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = AWSCognitoAuthPlugin;
+		};
+		A9745A882E6E0E3C0057FBA0 /* Amplify */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A9745A832E6A3C030057FBA0 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = Amplify;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A9356B7F2E4E23AF00AF5216 /* Project object */;
 }
